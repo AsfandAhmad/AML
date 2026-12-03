@@ -1,3 +1,8 @@
+
+python -m pip install numpy pandas scikit-learn matplotlib pillow openpyxl
+
+
+
 # ============ AML LAB CHEAT SHEET (Labs 01-12) ============
 # Labs 08, 09, 11 need AML_Practice_Data.xlsx in the same folder.
 # Run one lab at a time: copy a section into its own script.
